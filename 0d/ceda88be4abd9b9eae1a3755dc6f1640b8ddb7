@@ -1,0 +1,34 @@
+internal/httpapi/assistant_cli_usage_test.go
+  s_bc5be41b7ffcca::t_3409c7c60f786a 38
+internal/httpapi/assistant_diagnostic_environment.go
+  s_bc5be41b7ffcca::t_bb7e14266193b8 48-50
+internal/runtime/command_binding.go
+  s_bc5be41b7ffcca::t_64a0348ea86036 222-225,238,240-245
+internal/httpapi/assistant_schedule_usage_test.go
+  s_bc5be41b7ffcca::t_046e13fe250592 50
+internal/httpapi/assistant_codex_cache_write_test.go
+  s_bc5be41b7ffcca::t_f69e5fe6d864a9 60
+internal/httpapi/assistant_failure_priority_test.go
+  s_bc5be41b7ffcca::t_3b4a0f3c37a8b8 188-191
+internal/httpapi/assistant_engine_codex_test.go
+  s_bc5be41b7ffcca::t_d215bdaade1123 5,7,15-17,242-245,247,254,291-332
+internal/httpapi/assistant_engine_codex.go
+  s_bc5be41b7ffcca::t_a3421d64a946cc 95-96,197-207,209-212,214-215,217-221,231-232,237-241,270-291
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0dceda88be4abd9b9eae1a3755dc6f1640b8ddb7",
+  "prompts": {},
+  "logical_commit_id": "c922c0be34b0b5864df0247c1fb6692a72e825fb",
+  "sessions": {
+    "s_bc5be41b7ffcca": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23c09-081a-7423-8a7b-5705794d2f70",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yangjian <yangjian@bigo.sg>"
+    }
+  }
+}
