@@ -1,0 +1,22 @@
+internal/gitwork/patch.go
+  s_f7d5c4b48abbb8::t_cdb3b1c5b178ed 198,211-248
+internal/gitwork/patch_baseline_test.go
+  s_f7d5c4b48abbb8::t_12c4a78b364975 1-98
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f9a9ca7447fb7041875963b7ac7d06676221dc8c",
+  "prompts": {},
+  "logical_commit_id": "f9a9ca7447fb7041875963b7ac7d06676221dc8c",
+  "sessions": {
+    "s_f7d5c4b48abbb8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24fc2-ed2b-7710-8864-37a55577451f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Yang <2832943+iopass4@users.noreply.github.com>"
+    }
+  }
+}
